@@ -19,6 +19,6 @@ _**TODO**: links are not working (refering the the private repository. Make sure
 
 # CloudML engine
 
-The enactment of CloudML models _i.e._ the actual deployment of services in the CloudML is realized by the CloudML engine. This engine can be accessed programatically via a Facade, or via a Shell.
+The enactment of CloudML models _i.e._ the actual deployment of services in the CloudML is realized by the CloudML engine. This engine can be accessed programatically via a Facade, or via a [Shell](https://github.com/SINTEF-9012/cloudml/wiki/Cloudml-shell).
 
 _**TODO**: elaborate more_
