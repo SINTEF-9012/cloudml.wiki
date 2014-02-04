@@ -1,4 +1,3 @@
-
 The runtime model of the system can be manipulated in both imperative and declarative ways. It can
 be modified through a set of instructions (e.g. instantiate/destroy a node of a predefined type), or a new
 model can be provided to replace the instantiated one. The latter can be an in memory model or defined
@@ -14,7 +13,7 @@ Moreover bindings can be specified between artefacts ports representing either d
 communication channels (e.g., a Java servlet communicates with another Java servlet through Hypertext
 Transfer Protocol Secure - HTTPS - on port 443).
 
-Accordincly, the models@runtime will provide the following interfaces
+Accordingly, the models@runtime will provide the following interfaces
 
 ##Actions on Types
 Command | description
