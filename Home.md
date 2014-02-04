@@ -11,7 +11,7 @@ _**TODO**: update metamodel figure with the latest version_
 
 CloudML provides 3 ways of accessing its API in order to instantiate models:
 
-1. Programatically, via [the Java API] (https://github.com/SINTEF-9012/cloudml/tree/master/model)
+1. Programatically, via [the Java API] (https://github.com/SINTEF-9012/cloudml/tree/master/facade)
 2. From a [JSON file] (https://github.com/SINTEF-9012/cloudml/tree/master/codecs/json)
 3. From an [Ecore/XMI file] (https://github.com/SINTEF-9012/cloudml/tree/master/codecs/xmi), which you can create in an Eclipse editor
 
