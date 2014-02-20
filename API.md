@@ -53,7 +53,7 @@ getDeploymentModel() | return the current deploymentModel
 loadDeploymentModel(deploymentModel) | load a deployment model as the current deploymentModel
 saveDeploymentModel(deploymentModel) | save the current deploymentModel
 
-##Lyfecycle commands
+##Lifecycle commands
 In addition the models@runtime engine of CloudML will provide the following interface to manage the lyfe cycles of node and artefact instances.
 
 Command | description
