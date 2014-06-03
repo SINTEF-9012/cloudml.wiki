@@ -39,6 +39,9 @@ In addition, CloudML offers a [DOT codecs](https://github.com/SINTEF-9012/cloudm
 
 # CloudML engine
 
-The enactment of CloudML models _i.e._ the actual deployment of services in the CloudML is realized by the CloudML engine. This engine can be accessed programatically via a [Facade](https://github.com/SINTEF-9012/cloudml/tree/master/facade), via a [Shell](https://github.com/SINTEF-9012/cloudml/tree/master/ui/shell), via the [websocket interface](https://github.com/SINTEF-9012/cloudml/tree/master/ui/websocket).
+The enactment of CloudML models _i.e._ the actual deployment of services in the CloudML is realized by the CloudML engine. This engine can be accessed programatically via:
+* a [Facade](https://github.com/SINTEF-9012/cloudml/tree/master/facade), 
+* a [Shell](https://github.com/SINTEF-9012/cloudml/tree/master/ui/shell), 
+* a [websocket interface](https://github.com/SINTEF-9012/cloudml/tree/master/ui/websocket).
 
 _**TODO**: elaborate more_
