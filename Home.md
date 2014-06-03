@@ -36,7 +36,6 @@ CloudML provides 3 ways of accessing its API in order to instantiate models:
 
 In addition, CloudML offers a [DOT codecs](https://github.com/SINTEF-9012/cloudml/tree/master/codecs/dot), which generates a DOT file that can be used to visualize the topology of a deployment model. The list of codecs is available [here](https://github.com/SINTEF-9012/cloudml/tree/master/codecs)
 
-_**TODO**: Make sure all the modules we refere to in these links have a proper README.MD. Make sure we provide some examples that can be made publicly available (with no key, etc)_
 
 # CloudML engine
 
