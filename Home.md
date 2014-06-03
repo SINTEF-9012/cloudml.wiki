@@ -4,7 +4,7 @@ Welcome to the cloudml wiki!
 
 Before you start with CloudML, please have a look at the CloudML metamodel. It is the main API to use when interacting with CloudML. In particular, please pay a close attention to the containment relationships, which impact the way models (instances of this metamodel) are serialized.
 
-![Excerpt of the type part of the CloudML Metamodel](https://github.com/SINTEF-9012/cloudml/blob/master/docs/images/cloudml_mm_types.png)
+![Excerpt of the type part of the CloudML Metamodel](https://raw.githubusercontent.com/SINTEF-9012/cloudml/master/docs/images/cloudml_mm_types.png)
 
 # API usages & Models
 
