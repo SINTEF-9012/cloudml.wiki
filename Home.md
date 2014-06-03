@@ -1,8 +1,8 @@
 Welcome to the cloudml wiki!
 
-# Metamodel
+Before you start with CloudML, please have a look at the CloudML metamodel. It is the main API to use when interacting with CloudML.
 
-Before you start with CloudML, please have a look at the CloudML metamodel. It is the main API to use when interacting with CloudML. 
+# Metamodel 
 
 CloudML allows developers to model the provisioning and deployment of a multi-cloud application at two levels of abstraction: (i) the Cloud Provider-Independent Model (CPIM), which specifies the provisioning and deployment of a multi-cloud application in a cloud provider-agnostic way ; (ii) the Cloud Provider-Specific Model (CPSM), which refines the CPIM and specifies the provisioning and deployment of a multi-cloud application in a cloud provider-specific way. This two-level approach is agnostic to any development paradigm and technology, meaning that the application developers can design and implement their applications based on their preferred paradigms and technologies.
 
