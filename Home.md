@@ -12,14 +12,19 @@ CloudML is also inspired by component-based approaches in order to facilitate se
 
 In the following, we provide a description of the most important classes and corresponding properties in the metamodel.
 
-A _CloudMLModel _consists of _CloudMLElements_ (these classes have been omitted from the previous Figure to increase the readability). A _CloudMLElement _can be associated to _Property _and _Resources_. A _Resource _represents an artefact (e.g., scripts, binaries, configuration files, etc.) adopted to manage the deployment life-cycle (e.g., download, configure, install, start, and stop). The three main types of _CloudMLElements _are _Component_, _Relationship_, and _ExecutionBinding_.
+A _CloudMLModel_ consists of _CloudMLElements_ (these classes have been omitted from the previous Figure to increase the readability). A _CloudMLElement_ can be associated to _Property_ and _Resources_. A _Resource_ represents an artefact (e.g., scripts, binaries, configuration files, etc.) adopted to manage the deployment life-cycle (e.g., download, configure, install, start, and stop). The three main types of _CloudMLElements_ are _Component_, _Relationship_, and _ExecutionBinding_.
 
-A _Component _represents a reusable type of component. A _Component _can be an _ExternalComponent _managed and provided as a service by a _Provider _(e.g., a Beanstalk container), or an _InternalComponent _managed and deployed by CloudML (e.g., a Servlet container). 
+A _Component_ represents a reusable type of component. A _Component_ can be an _ExternalComponent_ managed and provided as a service by a _Provider_ (e.g., a Beanstalk container), or an _InternalComponent_ managed and deployed by CloudML (e.g., a Servlet container). 
 
-A _VM _is a type of _ExternalComponent _and represents a reusable type of virtual machine (e.g., a virtual machine running Linux)
+A _VM_ is a type of _ExternalComponent_ and represents a reusable type of virtual machine (e.g., a virtual machine running Linux)
 
-A _Port _represents an interface of a component. A _Port _can be a _ProvidedPort_, meaning that it supplies a feature provided by the component (e.g., the servlet provides a REST interface), or a _RequiredPort_, meaning that it consumes a feature (e.g., a servlet requires another servlet offering a REST interface). Only internal components can have a _RequiredPort _since this requires to be fully managed by CloudML. The property _isMandatory _represents that the internal component depends on this feature. The property _isLocal _represents that the component requesting the feature and the component providing the feature have to be deployed on the same external component.
+A _Port_ represents an interface of a component. A _Port_ can be a _ProvidedPort_, meaning that it supplies a feature provided by the component (e.g., the servlet provides a REST interface), or a _RequiredPort_, meaning that it consumes a feature (e.g., a servlet requires another servlet offering a REST interface). Only internal components can have a _RequiredPort_ since this requires to be fully managed by CloudML. The property _isMandatory_ represents that the internal component depends on this feature. The property _isLocal_ represents that the component requesting the feature and the component providing the feature have to be deployed on the same external component.
 
+An _ExecutionPlatform_ port represents another type of interface of a component. An _ExecutionPlatform_ can be a _ProvidedExecutionPlatform_, meaning that a component supplies an execution environment (e.g., the servlet container has to be executed on a VM running Linux), or a _RequiredExecutionPlatform_, meaning that an internal component requires an execution platform in order to be executed.
+
+A _Relationship_ represents a reusable type of relationship between ports of two internal components. A relationship can be associated to resources specifying how to configure the components in order to communicate with each other.
+
+An _ExecutionBinding_ represents a reusable type of binding between a required and a provided execution platform port. Resources can be associated to Execution Binding specifying how to configure the execution platform and the component to be deployed on it. 
 
 # API usages & Models
 
