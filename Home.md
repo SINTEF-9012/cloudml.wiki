@@ -26,6 +26,25 @@ A _Relationship_ represents a reusable type of relationship between ports of two
 
 An _ExecutionBinding_ represents a reusable type of binding between a required and a provided execution platform port. Resources can be associated to Execution Binding specifying how to configure the execution platform and the component to be deployed on it. 
 
+# Installation
+
+You can build CloudML by using:
+```
+mvn clean install
+```
+In order to use CloudML as a library by including in your path the jar file called: 'cloudml-library.jar' that has been generated in the 'facade\target' folder.
+
+You can use CloudML as a service by starting the jar file called: 'cloudml-WebSocket.jar' that has been generated in the 'ui\websocket\target' folder. This jar file should be placed together with the 'lib' folder that has also been generated in 'ui\websocket\target'. The command to start the service is the following:
+```
+java -jar cloudml-WebSocket.jar
+```
+
+Finally you can use CloudML has a command line tool by starting the jar file called: 'cloudml-shell.jar' that has been generated in the 'ui\shell\target' folder. This jar file should be placed together with the 'lib' folder that has also been generated in 'ui\websocket\target'. The command to start the service is the following:
+```
+java -jar cloudml-shell.jar -i
+```
+
+
 # API usages & Models
 
 CloudML provides 3 ways of accessing its API in order to instantiate models:
