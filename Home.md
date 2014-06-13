@@ -43,7 +43,7 @@ Finally you can use CloudML has a command line tool by starting the jar file cal
 ```
 java -jar cloudml-shell.jar -i
 ```
-
+For the credentials description, please refer to the provider definition [the JSON codec] (https://github.com/SINTEF-9012/cloudml/tree/master/codecs/json).
 
 # API usages & Models
 
