@@ -45,8 +45,7 @@ java -jar cloudml-shell.jar -i
 ```
 For the **credentials description**, please refer to the provider definition [the JSON codec] (https://github.com/SINTEF-9012/cloudml/tree/master/codecs/json).
 
-
-
+The CloudML **log file** is available at the following directory: "C:\Users\<your username>" on windows or "/home/yourusername" on Linux.
 
 # API usages & Models
 
