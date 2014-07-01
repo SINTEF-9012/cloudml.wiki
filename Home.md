@@ -47,6 +47,16 @@ For the **credentials description**, please refer to the provider definition [th
 
 The CloudML **log file** is available at the following directory: "C:\Users\<your username>" on windows or "/home/yourusername" on Linux.
 
+For now CloudML supports the following Providers and services:
+* Amazon EC2
+* Flexiant FCO
+* Openstack nova
+* Amazon Beanstalk
+* Amazon RDS
+* Amazon SQS
+* CloudBees Application container
+* CloudBees database
+
 # API usages & Models
 
 CloudML provides 3 ways of accessing its API in order to instantiate models:
