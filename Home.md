@@ -28,9 +28,20 @@ An _ExecutionBinding_ represents a reusable type of binding between a required a
 
 # Installation
 
+Prerequisites:
+* java7 (openjdk)
+* at least 2 GB RAM (better 4) or you may run into "out of memory" error during installation
+
 You can build CloudML by using:
 ```
 mvn clean install
+```
+
+If build fails - check this page http://goo.gl/djie05 (history of builds), find the latest successful build (green label) and inside cloudml folder run:
+
+```
+git reset --hard ID_OF_SUCCESSFUL_BUILD
+mvn -q clean install
 ```
 In order to use CloudML as a library by including in your path the jar file called: 'cloudml-library.jar' that has been generated in the 'facade\target' folder. If you plan to deploy your applications on AWS EC2 you should also include the ec2 driver: 'aws-ec2-1.7.2.jar'
 
