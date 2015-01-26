@@ -37,10 +37,10 @@ You can build CloudML by using:
 mvn clean install
 ```
 
-If build fails - check this page http://goo.gl/djie05 (history of builds), find the latest successful build (green label) and inside cloudml folder run:
+If build fails - check this page http://goo.gl/djie05 (history of builds), find the latest successful build (green label), open it and you'll find commit ID. Then, inside cloudml folder run:
 
 ```
-git reset --hard ID_OF_SUCCESSFUL_BUILD
+git reset --hard ID_OF_SUCCESSFUL_COMMIT
 mvn -q clean install
 ```
 In order to use CloudML as a library by including in your path the jar file called: 'cloudml-library.jar' that has been generated in the 'facade\target' folder. If you plan to deploy your applications on AWS EC2 you should also include the ec2 driver: 'aws-ec2-1.7.2.jar'
