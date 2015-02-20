@@ -45,6 +45,20 @@ mvn -q clean install
 ```
 In order to use CloudML as a library by including in your path the jar file called: 'cloudml-library.jar' that has been generated in the 'facade\target' folder. If you plan to deploy your applications on AWS EC2 you should also include the ec2 driver: 'aws-ec2-1.7.2.jar'
 
+The library can be used in two modes: local and remote. In the local mode the CloudML library is actually used to perform the deployment.
+```
+CloudML cml= Factory.getInstance().getCloudML();
+CommandFactory fcommand = new CommandFactory();
+CloudMlCommand load = fcommand.loadDeployment(this.jSonFile.getAbsolutePath());
+CloudMlCommand deploy = fcommand.deploy();
+cscript.fireAndWait(load);
+cscript.fireAndWait(deploy);
+```
+In the remote mode, the library can be used to trigger a deployment by a remote CloudML started as a service. In order to do so, you only need to change one line in your code:
+```
+CloudML cml= Factory.getInstance().getCloudML("ws://ip:port");
+```
+
 You can use CloudML as a service by starting the jar file called: 'cloudml-WebSocket.jar' that has been generated in the 'ui\websocket\target' folder. This jar file should be placed together with the 'lib' folder that has also been generated in 'ui\websocket\target'. The command to start the service is the following:
 ```
 java -jar cloudml-WebSocket.jar
