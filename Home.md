@@ -51,8 +51,8 @@ CloudML cml= Factory.getInstance().getCloudML();
 CommandFactory fcommand = new CommandFactory();
 CloudMlCommand load = fcommand.loadDeployment(this.jSonFile.getAbsolutePath());
 CloudMlCommand deploy = fcommand.deploy();
-cscript.fireAndWait(load);
-cscript.fireAndWait(deploy);
+cml.fireAndWait(load);
+cml.fireAndWait(deploy);
 ```
 In the remote mode, the library can be used to trigger a deployment by a remote CloudML started as a service. In order to do so, you only need to change one line in your code:
 ```
