@@ -81,7 +81,7 @@ For now CloudML supports the following Providers and services:
 * Amazon SQS
 * CloudBees Application container
 * CloudBees database
-* Cloud Foundry
+* Cloud Foundry v2 Public and Private clouds
 
 # API usages & Models
 
