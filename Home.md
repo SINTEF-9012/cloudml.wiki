@@ -26,6 +26,8 @@ A _Relationship_ represents a reusable type of relationship between ports of two
 
 An _ExecutionBinding_ represents a reusable type of binding between a required and a provided execution platform port. Resources can be associated to Execution Binding specifying how to configure the execution platform and the component to be deployed on it. 
 
+**A tutorial about how to write a CloudML is available here:** http://cloudml.org/tutorials/
+
 # Installation
 
 Prerequisites:
@@ -71,7 +73,7 @@ Finally you can use CloudML has a command line tool by starting the jar file cal
 java -jar cloudml-shell.jar -i
 ```
 
-**An interactive tutorial demonstrating how to use the command line tool is available here:** http://cloudml.org/tutorial/
+**An interactive tutorial demonstrating how to use the command line tool is available here:** http://cloudml.org/tutorials/
 
 For the **credentials description**, please refer to the provider definition [the JSON codec] (https://github.com/SINTEF-9012/cloudml/tree/master/codecs/json).
 
@@ -105,5 +107,3 @@ The enactment of CloudML models _i.e._ the actual deployment of services in the 
 * a [Facade](https://github.com/SINTEF-9012/cloudml/tree/master/facade), 
 * a [Shell](https://github.com/SINTEF-9012/cloudml/tree/master/ui/shell), 
 * a [websocket interface](https://github.com/SINTEF-9012/cloudml/tree/master/ui/websocket).
-
-_**TODO**: elaborate more_
