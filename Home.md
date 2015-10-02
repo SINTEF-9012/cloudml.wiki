@@ -63,13 +63,14 @@ You can use CloudML as a service by starting the jar file called: 'cloudml-WebSo
 ```
 java -jar cloudml-WebSocket.jar
 ```
+**A video demonstrating how to use the CloudML as a service is available here:** https://www.youtube.com/watch?v=sX74-V4MOYk&index=2&list=PLbBGi9aM1SkVSBai9E1hrGpsMlB_2mFdq
 
 Finally you can use CloudML has a command line tool by starting the jar file called: 'cloudml-shell.jar' that has been generated in the 'ui\shell\target' folder. This jar file should be placed together with the 'lib' folder that has also been generated in 'ui\websocket\target'. The command to start the service is the following:
 ```
 java -jar cloudml-shell.jar -i
 ```
 
-**A tutorial demonstrating how to use the command line tool is available here:** http://cloudml.org/tutorial/
+**An interactive tutorial demonstrating how to use the command line tool is available here:** http://cloudml.org/tutorial/
 
 For the **credentials description**, please refer to the provider definition [the JSON codec] (https://github.com/SINTEF-9012/cloudml/tree/master/codecs/json).
 
